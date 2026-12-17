@@ -1,10 +1,14 @@
-package com.example;
+import java.time.LocalDate;
+import java.time.Month;
 
-/**
- * Hello world!
- */
-public class App {
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+void main() {
+	Persona persona1 = new Persona();
+	Persona persona2 = new Persona(
+			"Belen", 
+			"Peñas",
+			"Rodriguez",
+			Genero.MUJER, 
+			LocalDate.of(1995, Month.FEBRUARY, 11),
+			1.64);
+	
 }
